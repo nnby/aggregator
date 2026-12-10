@@ -1,9 +1,10 @@
 proxies:
-  - {name: 🇹🇼 台湾高速节点2, server: 118.232.199.29, port: 443, type: trojan, password: 0ddffc7a-036f-4faa-99a5-fe7bd8d0104f, sni: node2.yuntongclouds.com, skip-cert-verify: true, udp: true}
-  - {name: 🇺🇸 美国高速节点1, server: 144.34.178.66, port: 1443, type: trojan, password: 0ddffc7a-036f-4faa-99a5-fe7bd8d0104f, sni: node4.yuntongclouds.com, skip-cert-verify: true, udp: true}
-  - {name: 🇨🇳 中国联通节点1, server: 115.231.220.33, port: 5443, type: trojan, password: 0ddffc7a-036f-4faa-99a5-fe7bd8d0104f, sni: nodecn1.jiayinetwork.es, skip-cert-verify: true, udp: true}
-  - {name: 🇹🇼 台湾高速节点, server: 103.137.63.77, port: 443, type: trojan, password: 0ddffc7a-036f-4faa-99a5-fe7bd8d0104f, sni: node1.yuntongclouds.com, skip-cert-verify: true, udp: true}
-  - {name: 🇺🇸 美国 纽约线, server: video.tongspa.com, port: 2083, type: vless, uuid: 9abd0de0-90c7-4b7c-a0b9-7ae976cfcc24, tls: true, servername: video.tongspa.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /wscd5c30ea3b, headers: {Host: media.tongspa.com}}, udp: true}
-  - {name: 🇺🇸 美国 洛杉矶, server: la.xiazai.cc.cd, port: 2083, type: vless, uuid: 9abd0de0-90c7-4b7c-a0b9-7ae976cfcc24, tls: true, servername: la.xiazai.cc.cd, client-fingerprint: chrome, network: ws, ws-opts: {path: /e407ba38ad4e, headers: {Host: la.xiazai.cc.cd}}, udp: true}
-  - {name: 🇹🇼 台湾高速节点3, server: 118.232.199.14, port: 443, type: trojan, password: 0ddffc7a-036f-4faa-99a5-fe7bd8d0104f, sni: node3.yuntongclouds.com, skip-cert-verify: true, udp: true}
-  - {name: G I C A B N H T H N, server: expired.example.com, port: 80, type: vmess, uuid: 6381b1cc-a5c6-4b9e-a31a-36c9fe77e84b, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /expired, headers: {Host: expired.example.com}}, udp: true}
+  - {name: 🇹🇼 台湾高速节点3, server: 118.232.199.14, port: 443, type: trojan, password: fffeb50b-c60c-4c29-8253-d9153b1bfec7, sni: node3.yuntongclouds.com, skip-cert-verify: true, udp: true}
+  - {name: 🇺🇸 美国高速节点1, server: 144.34.178.66, port: 1443, type: trojan, password: fffeb50b-c60c-4c29-8253-d9153b1bfec7, sni: node4.yuntongclouds.com, skip-cert-verify: true, udp: true}
+  - {name: 🇯🇵 日本 高速线, server: edge.xiazai.cc.cd, port: 2083, type: vless, uuid: 9666af60-bfcc-4c77-a681-9f478b1c3e17, tls: true, servername: edge.xiazai.cc.cd, client-fingerprint: chrome, network: ws, ws-opts: {path: /673a1a7cbf75, headers: {Host: edge.xiazai.cc.cd}}, udp: true}
+  - {name: 🇹🇼 台湾高速节点, server: 103.137.63.77, port: 443, type: trojan, password: fffeb50b-c60c-4c29-8253-d9153b1bfec7, sni: node1.yuntongclouds.com, skip-cert-verify: true, udp: true}
+  - {name: G I C A B N H T H N, server: expired.example.com, port: 80, type: vmess, uuid: 82fd88b1-bc45-4abc-bb8a-199d8604fb87, alterId: 0, cipher: auto, tls: false, network: ws, ws-opts: {path: /expired, headers: {Host: expired.example.com}}, udp: true}
+  - {name: 🇺🇸 美国 纽约线, server: video.tongspa.com, port: 2083, type: vless, uuid: 9666af60-bfcc-4c77-a681-9f478b1c3e17, tls: true, servername: video.tongspa.com, client-fingerprint: chrome, network: ws, ws-opts: {path: /wscd5c30ea3b, headers: {Host: media.tongspa.com}}, udp: true}
+  - {name: 🇹🇼 台湾高速节点2, server: 118.232.199.29, port: 443, type: trojan, password: fffeb50b-c60c-4c29-8253-d9153b1bfec7, sni: node2.yuntongclouds.com, skip-cert-verify: true, udp: true}
+  - {name: 🇺🇸 美国 洛杉矶, server: la.xiazai.cc.cd, port: 2083, type: vless, uuid: 9666af60-bfcc-4c77-a681-9f478b1c3e17, tls: true, servername: la.xiazai.cc.cd, client-fingerprint: chrome, network: ws, ws-opts: {path: /e407ba38ad4e, headers: {Host: la.xiazai.cc.cd}}, udp: true}
+  - {name: 🇨🇳 中国联通节点1, server: 115.231.220.33, port: 5443, type: trojan, password: fffeb50b-c60c-4c29-8253-d9153b1bfec7, sni: nodecn1.jiayinetwork.es, skip-cert-verify: true, udp: true}
