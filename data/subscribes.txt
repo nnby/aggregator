@@ -1,4 +1,3 @@
-https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=5589531a3fcbf35b54d65decff6ad979
-https://shopdcom.pro/api/v1/client/subscribe?token=e8247b8ccfdc4a4073f510d95ee8bbd1
-https://nlogin.lianjieni.com/s/991829139abf7d78f4c80242b88632f6
-https://www.yywhale.com/api/v1/client/subscribe?token=b413170062b9528ff54ab8d0eb24491c
+https://www.yywhale.com/api/v1/client/subscribe?token=46f32046a6537e09093f434b03b16260
+https://shopdcom.pro/api/v1/client/subscribe?token=426e5ccbcf205b9cbc394b2d3343476e
+https://vv.louwangzhiyu.org/api/v1/client/subscribe?token=bcd5c56a2b7f42e2e2a6d7619a27f5bc
